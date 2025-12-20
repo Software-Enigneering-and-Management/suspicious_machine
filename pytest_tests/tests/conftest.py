@@ -11,14 +11,12 @@ def pytest_addoption(parser):
     parser.addoption(
         "--data",
         action="store",
-        default="data/investigation_train_large_checked.csv",
-        help="Path to data CSV file (relative to pytest_tests directory)"
+        default="data/investigation_train_large_checked.csv"
     )
     parser.addoption(
         "--model",
         action="store",
-        default="data/rotterdam_model.onnx",
-        help="Path to ONNX model file (relative to pytest_tests directory)"
+        default="data/model_2.onnx"
     )
 
 
